@@ -128,6 +128,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .intro__bio { margin-top: 14px; max-width: 640px; font-size: clamp(19px, 2vw, 22px); line-height: 1.45; color: var(--text-soft); }
 .intro__status { margin-top: 22px; display: inline-flex; align-items: center; gap: 8px; }
 .intro__status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #5cb85c; box-shadow: 0 0 0 3px color-mix(in srgb, #5cb85c 22%, transparent); }
+.intro__links { margin-top: 12px; display: flex; gap: 8px; align-items: center; }
 
 .glow {
   height: clamp(70px, 12vw, 120px);
