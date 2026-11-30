@@ -245,6 +245,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .about__photo img { width: 100%; border-radius: 10px; }
 .about__photo figcaption { margin-top: 10px; }
 .about h2 { margin-top: clamp(40px, 6vw, 56px); font-size: 24px; font-weight: 500; }
+.about__text { margin-top: 16px; max-width: 640px; display: grid; gap: 12px; color: var(--text-soft); }
+.about__skills { margin-top: 18px; }
 .principles { margin-top: 20px; display: grid; gap: 14px; counter-reset: p; }
 .principles li { display: grid; grid-template-columns: 28px 1fr; color: var(--text-soft); }
 .principles li::before { counter-increment: p; content: counter(p, decimal-leading-zero); font-family: var(--font-sans); font-size: 11px; color: var(--faint); padding-top: 6px; }
